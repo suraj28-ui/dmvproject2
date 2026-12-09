@@ -1,0 +1,38 @@
+FIVE Vs AUDIT - SYNTHETIC EVENT STREAM
+Volume: 15,000 events | CSV + JSONL bytes: 6,296,377
+Velocity: peak 30-minute window = 339 events
+Variety: 3 sources | 3 event types
+Veracity: 14,598/15,000 records pass all checks (97.32%)
+Value: valid purchase-event value = $625,299.86
+
+Quality issue counts (checks may overlap):
+Invalid quantity      150
+Invalid price          90
+Invalid region        105
+Duplicate event ID     60
+
+Source counts:
+source
+web       6722
+mobile    5296
+store     2982
+
+Event type counts:
+event_type
+purchase       12676
+add_to_cart     1737
+refund           587
+
+Valid purchase value by category:
+category
+Stationery     $80,508.85
+Lifestyle     $215,641.93
+Electronics   $329,149.08
+
+First five events:
+   event_id          event_time source  event_type customer_id      product    category  quantity  unit_price region
+EVT-0000001 2025-03-01 04:31:02 mobile    purchase     C-04920     Notebook  Stationery         3        4.71  North
+EVT-0000002 2025-03-01 00:44:27  store    purchase     C-02919 Water Bottle   Lifestyle         4       15.27  South
+EVT-0000003 2025-03-01 12:17:58 mobile add_to_cart     C-02334      USB Hub Electronics         4       20.91  South
+EVT-0000004 2025-03-01 00:51:32    web    purchase     C-02311    Desk Lamp Electronics         2       30.27   East
+EVT-0000005 2025-03-01 09:11:25 mobile    purchase     C-03499    Desk Lamp Electronics         1       29.36   East

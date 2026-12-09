@@ -1,0 +1,21 @@
+event_id,event_time,source,event_type,customer_id,product,category,quantity,unit_price,region
+EVT-0000001,2025-03-01 04:31:02,mobile,purchase,C-04920,Notebook,Stationery,3,4.71,North
+EVT-0000002,2025-03-01 00:44:27,store,purchase,C-02919,Water Bottle,Lifestyle,4,15.27,South
+EVT-0000003,2025-03-01 12:17:58,mobile,add_to_cart,C-02334,USB Hub,Electronics,4,20.91,South
+EVT-0000004,2025-03-01 00:51:32,web,purchase,C-02311,Desk Lamp,Electronics,2,30.27,East
+EVT-0000005,2025-03-01 09:11:25,mobile,purchase,C-03499,Desk Lamp,Electronics,1,29.36,East
+EVT-0000006,2025-03-01 17:32:40,web,purchase,C-04808,Travel Mug,Lifestyle,2,17.82,West
+EVT-0000007,2025-03-01 09:12:18,web,purchase,C-01266,Notebook,Stationery,5,4.55,West
+EVT-0000008,2025-03-01 06:48:35,mobile,purchase,C-00562,Water Bottle,Lifestyle,2,17.32,West
+EVT-0000009,2025-03-01 16:23:37,web,add_to_cart,C-00120,Pen Set,Stationery,2,7.96,South
+EVT-0000010,2025-03-01 01:45:53,store,purchase,C-01466,Notebook,Stationery,1,4.32,North
+EVT-0000011,2025-03-01 15:12:47,store,add_to_cart,C-02022,USB Hub,Electronics,5,22.15,East
+EVT-0000012,2025-03-01 00:18:31,web,refund,C-00044,Travel Mug,Lifestyle,3,17.43,West
+EVT-0000013,2025-03-01 06:12:17,web,add_to_cart,C-02854,Water Bottle,Lifestyle,1,17.72,North
+EVT-0000014,2025-03-01 14:24:27,web,purchase,C-04989,Water Bottle,Lifestyle,2,16.32,North
+EVT-0000015,2025-03-01 19:28:06,store,purchase,C-04732,Water Bottle,Lifestyle,5,16.08,South
+EVT-0000016,2025-03-01 00:51:31,web,refund,C-04991,Water Bottle,Lifestyle,1,17.0,South
+EVT-0000017,2025-03-01 18:41:11,store,purchase,C-01986,USB Hub,Electronics,2,23.21,North
+EVT-0000018,2025-03-01 09:10:17,mobile,purchase,C-02077,Notebook,Stationery,5,4.31,West
+EVT-0000019,2025-03-01 20:16:09,mobile,purchase,C-01618,Travel Mug,Lifestyle,4,17.73,South
+EVT-0000020,2025-03-01 04:01:31,web,add_to_cart,C-04739,Desk Lamp,Electronics,5,34.17,East
